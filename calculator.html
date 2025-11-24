@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Boutons d'accueil -->
+    <button id="openCalc">Ouvrir la calculatrice</button>
+    <button id="toggleTheme">Changer de thème</button>
+
+    <!-- Calculatrice -->
+    <div id="calculatorPopup">
+        <table border="1">
+            <tr>
+                <td colspan="3" id="res"></td>
+                <td><button id="clear">C</button></td>
+            </tr>
+            <tr>
+                <td><button value="1">1</button></td>
+                <td><button value="2">2</button></td>
+                <td><button value="3">3</button></td>
+                <td><button value="-">-</button></td>
+            </tr>
+            <tr>
+                <td><button value="4">4</button></td>
+                <td><button value="5">5</button></td>
+                <td><button value="6">6</button></td>
+                <td><button value="+">+</button></td>
+            </tr>
+            <tr>
+                <td><button value="7">7</button></td>
+                <td><button value="8">8</button></td>
+                <td><button value="9">9</button></td>
+                <td><button value="*">*</button></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button value="0">0</button></td>
+                <td><button id="equals">=</button></td>
+                <td><button value="/">/</button></td>
+            </tr>
+        </table>
+
+        <button id="toggleHist">Afficher l'historique</button>
+        <h3>Historique des calculs</h3>
+        <table id="historiqueTable" border="1">
+            <thead>
+                <tr>
+                    <th>Expression</th>
+                    <th>Résultat</th>
+                </tr>
+            </thead>
+            <tbody id="historyBody">
+                <!-- Historique dynamique -->
+            </tbody>
+        </table>
+    </div>
+ <script src="script.js"></script>
+</body>
+</html>
