@@ -1,2 +1,12 @@
-# js-calculator
-A simple javascript calculator
+# JavaScript Calculator
+A  calculator built using HTML, CSS, and JavaScript.  
+
+## Features
+- Basic arithmetic operations
+- Clean responsive design
+- Dark mode toggle
+- Calculation history
+
+## How to run
+Just open `index.html` in your browser.
+
