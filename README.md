@@ -8,5 +8,5 @@ A  calculator built using HTML, CSS, and JavaScript.
 - Calculation history
 
 ## How to run
-Just open `index.html` in your browser.
+Just open `calculator.html` in your browser.
 
